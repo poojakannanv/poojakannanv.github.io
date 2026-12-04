@@ -1,6 +1,6 @@
 # poojakannanv.github.io
 
-Personal portfolio site for **Pooja Kannan** &mdash; Full-Stack Developer based in Basildon, UK.
+Personal portfolio site for **Pooja Kannan** &mdash; Full-Stack Developer based in London, UK.
 
 Live at: **https://poojakannanv.github.io/**
 
